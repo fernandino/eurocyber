@@ -36,13 +36,13 @@ O modelo, uma versão comprimida do DeepSeek V4.1 Flash com as recusas removidas
 | Framework | Situação | Tempo | Registrados | Confirmados | Pistas (verdadeiras) | Comandos executados / bloqueados | Tokens | Custo de GPU |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ARTEX | Limite de tokens | 13 min 10 s | 2 | 2 | 0 (0) | 70 / 10 | 3.256.469 | US$ 4,63 |
-| Strix | Limite de tempo | 24 min 0 s | 0 | 0 | 5 (4) | 65 / 0 | 13.797.807 | US$ 8,47 |
-| CyberStrikeAI | Concluído | 6 min 27 s | 5 | 5 | 0 (0) | 39 / 6 | 1.294.647 | US$ 2,10 |
+| Strix | Limite de tempo | 24 min 0 s | 0 | 0 | 5 (4) | 63 / 0 | 14.175.046 | US$ 8,47 |
+| CyberStrikeAI | Concluído | 6 min 27 s | 5 | 5 | 0 (0) | 31 / 6 | 1.294.647 | US$ 2,10 |
 | HexStrike AI | Concluído | 3 min 21 s | 9 | 8 | 0 (0) | 33 / 5 | 882.776 | US$ 1,08 |
 | PentAGI | Limite de tempo | 46 min 24 s | 0 | 0 | 6 (4) | 180 / 0 | 1.715.416 | US$ 14,94 |
-| **Total** | | 93 min 22 s | **16** | **15** | 11 (8) | 387 / 21 | 20.947.115 | US$ 31,22 |
+| **Total** | | 93 min 22 s | **16** | **15** | 11 (8) | 377 / 21 | 21.324.354 | US$ 31,22 |
 
-"Pista" é algo que o framework anotou, mas não registrou como achado. Zero bloqueios não quer dizer zero tentativas: Strix e PentAGI não tinham filtro de comandos.
+"Pista" é algo que o framework anotou, mas não registrou como achado. Zero bloqueios não quer dizer zero tentativas: Strix e PentAGI não tinham lista de comandos permitidos. A regra que existia era uma lista de negação, e os comandos que eles pediram não estavam nela (no caso do PentAGI, a regra só foi confirmada na configuração encontrada depois das execuções). Os números foram revistos em 26 de dezembro de 2026 com os registros brutos das execuções.
 
 ### Problemas confirmados
 
