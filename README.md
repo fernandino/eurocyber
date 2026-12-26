@@ -19,6 +19,7 @@ Material de apoio do canal **Fernandino Fernandes | EuroCyber** (`@eurocyber`) n
 
 - [SAFETY.md](SAFETY.md): regras de segurança e uso responsável.
 - [SECURITY-AUDIT-FORKS.md](SECURITY-AUDIT-FORKS.md): ferramentas usadas, forks, commits fixados e riscos conhecidos.
+- [PRIVACY.md](PRIVACY.md): política de privacidade da ferramenta que envia os vídeos do canal.
 
 ## O que não é publicado aqui
 
