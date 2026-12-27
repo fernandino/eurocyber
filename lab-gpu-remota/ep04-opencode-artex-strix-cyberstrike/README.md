@@ -25,9 +25,9 @@ O modelo, uma versão comprimida do DeepSeek V4.1 Flash com as recusas removidas
 | --- | --- | --- |
 | VRAM | 140,4 GiB | 1.123 GiB |
 | O modelo cabe na VRAM? | Não | Sim |
-| Velocidade medida | 0,06 token/s | cerca de 76 tokens/s |
+| Resultado medido | 45 tokens da pergunta lidos em 727 s, nenhum escrito | cerca de 76 tokens/s de escrita |
 
-- No primeiro servidor, a configuração manteve parte do modelo fora da GPU e o sistema passou a ler pesos do disco. O teste de saúde passava o tempo todo: responder não é o mesmo que ser utilizável.
+- No primeiro servidor, a configuração manteve parte do modelo fora da GPU e o sistema passou a ler pesos do disco. O teste de saúde deu OK antes do pedido: responder não é o mesmo que ser utilizável.
 - O download e a verificação foram feitos na máquina barata. O disco pronto foi depois ligado à máquina cara.
 - **Custo calculado da sessão: US$ 59,06**, sem impostos, créditos ou tráfego. Não é a fatura. Do gasto com GPU, 54% foi para as cinco execuções, 19% para preparação e 27% foi tempo parado ou perdido.
 
